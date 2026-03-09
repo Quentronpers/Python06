@@ -6,7 +6,7 @@
 #  By: qdecross <qdecross@student.42.fr>         +#+  +:+       +#+         #
 #                                              +#+#+#+#+#+   +#+            #
 #  Created: 2026/02/09 12:04:20 by qdecross        #+#    #+#               #
-#  Updated: 2026/02/09 14:59:51 by qdecross        ###   ########.fr        #
+#  Updated: 2026/03/09 11:08:45 by qdecross        ###   ########.fr        #
 #                                                                           #
 # ************************************************************************* #
 
@@ -23,7 +23,7 @@ def strength_potion() -> str:
 def invisibility_potion() -> str:
     from .elements import create_air, create_water
     return (f"Invisibility potion brewed with {create_air()}"
-            f"and {create_water()}")
+            f" and {create_water()}")
 
 
 def wisdom_potion() -> str:
